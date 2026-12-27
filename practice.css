@@ -780,3 +780,22 @@ button,
   -webkit-touch-callout: none;
 }
 
+/* FIXED TRANSITION TIMING */
+#timingRange,
+.range-labels,
+.manual-row {
+  display: none !important;
+}
+
+.timing-row {
+  display: flex !important;
+  justify-content: flex-end;
+}
+
+#timingValue {
+  display: block;
+  min-width: 100px;
+  font-weight: 700;
+  color: var(--green);
+}
+
