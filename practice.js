@@ -252,6 +252,14 @@ function showSlide(sectionIndex, slideIndex) {
 
   if (!slide) return;
 
+  // Prevent flicker when clicking the same lyric again.
+  if (
+    sectionIndex === currentSection &&
+    slideIndex === currentSlide
+  ) {
+    return;
+  }
+
   currentSection = sectionIndex;
   currentSlide = slideIndex;
 
