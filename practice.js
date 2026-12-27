@@ -189,17 +189,18 @@ function renderSlides() {
   });
 }
 
-function updateOutputButtons() {
-  $("onButton").classList.toggle(
-    "active",
-    outputOn
-  );
 
-  $("offButton").classList.toggle(
-    "active",
-    !outputOn
-  );
+function updateOutputButtons() {
+  const onButton = $("onButton");
+  const offButton = $("offButton");
+
+  onButton.classList.toggle("active", outputOn);
+  onButton.classList.toggle("on", outputOn);
+
+  offButton.classList.toggle("active", !outputOn);
+  offButton.classList.toggle("off", !outputOn);
 }
+
 
 function setLyricText(text, animate = true) {
   const lyric = $("lyric");
