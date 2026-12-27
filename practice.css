@@ -799,3 +799,7 @@ button,
   color: var(--green);
 }
 
+/* HIDE MANUAL TIMING - KEEP FADER */
+.manual-row {
+  display: none !important;
+}
