@@ -741,3 +741,24 @@ body>.modal{position:fixed!important;inset:0!important;width:100%!important;heig
 @media(max-width:390px){.top-sticky .app-header{padding-left:12px;padding-right:12px}.app-brand h1{font-size:18px}.top-sticky .preview-card{height:190px}.top-sticky .lyric-output{font-size:21px;padding:10px}.top-sticky .output-button{min-height:46px;font-size:14px}.slide-button{min-height:50px;font-size:14px}}
 @media(max-width:360px){.slide-grid{grid-template-columns:repeat(2,1fr)}}
 @media(min-width:700px){body>.modal{align-items:center}.management-dialog{max-height:88vh}}
+
+
+/* ON BUTTON - GREEN GLOW WHEN ACTIVE */
+#onButton.active {
+  background: #164d2e !important;
+  border: 1px solid #4ade80 !important;
+  color: #ffffff !important;
+  box-shadow:
+    0 0 8px rgba(74, 222, 128, 0.65),
+    0 0 20px rgba(74, 222, 128, 0.35),
+    inset 0 0 10px rgba(74, 222, 128, 0.12);
+}
+
+/* OFF BUTTON - NORMAL WHEN INACTIVE */
+#onButton:not(.active) {
+  background: #222326;
+  border-color: rgba(255,255,255,.10);
+  color: #aeb2b8;
+  box-shadow: none;
+}
+
