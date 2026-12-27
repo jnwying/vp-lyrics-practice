@@ -1,6 +1,6 @@
 const STORAGE_KEY = "vpLyricsPracticeSongs";
 const TRANSITION_KEY = "vpLyricsPracticeTransitionTime";
-const DEFAULT_TRANSITION_TIME = 300;
+const DEFAULT_TRANSITION_TIME = 250;
 
 const defaultSongs = [
   {
@@ -62,13 +62,7 @@ function loadLibrary() {
 }
 
 function loadSettings() {
-  const savedTransition = localStorage.getItem(TRANSITION_KEY);
-  const parsedTransition = Number(savedTransition);
-
-  transitionTime =
-    savedTransition !== null && Number.isFinite(parsedTransition)
-      ? Math.min(500, Math.max(0, parsedTransition))
-      : DEFAULT_TRANSITION_TIME;
+  transitionTime = 250;
   updateTransitionUI();
 }
 
