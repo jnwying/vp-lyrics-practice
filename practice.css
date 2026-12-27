@@ -762,3 +762,21 @@ body>.modal{position:fixed!important;inset:0!important;width:100%!important;heig
   box-shadow: none;
 }
 
+
+/* PREVENT ACCIDENTAL DOUBLE-TAP ZOOM */
+html,
+body {
+  touch-action: manipulation;
+  -webkit-text-size-adjust: 100%;
+}
+
+button,
+.output-button,
+.slide-button,
+.song-button {
+  touch-action: manipulation;
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+}
+
