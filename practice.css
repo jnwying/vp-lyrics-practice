@@ -558,248 +558,93 @@ input[type="range"] {
   }
 }
 
+/* MANAGEMENT MODAL */
+.management-dialog{width:min(100%,560px);padding-bottom:calc(14px + env(safe-area-inset-bottom))}
+.management-dialog .modal-header{margin-bottom:14px}
+.management-dialog .divider{margin:18px 0}
+.management-dialog .management-action{min-height:50px;font-size:14px}
+.management-dialog .management-heading{margin-top:2px;font-size:12px}
+.close-management-button{display:block;width:100%;min-height:48px;margin-top:20px;border:1px solid var(--border);border-radius:8px;background:#202124;color:var(--text);font-weight:700;text-align:center;appearance:none;-webkit-appearance:none}
+.close-management-button:active{background:#2a2b2e}
+.management-song{position:relative;z-index:100001;margin-bottom:14px}
+.management-label{margin-bottom:8px;color:var(--muted);font-size:10px;font-weight:800;letter-spacing:1.4px}
+.management-song .song-card{display:block;position:relative;width:100%;margin:0;padding:0;background:transparent;border:0}
+.management-song .song-button{display:flex;width:100%;min-height:52px;align-items:center;justify-content:space-between;padding:0 12px;border:1px solid var(--border);border-radius:8px;background:var(--panel2);color:var(--text);text-align:left;font-size:16px;font-weight:700}
+.management-song .dropdown-arrow{color:#999da4}
+.management-song .song-menu{position:absolute;top:calc(100% + 5px);left:0;right:0;z-index:100002;display:none;max-height:220px;overflow:auto;padding:5px;border:1px solid var(--border);border-radius:8px;background:#1b1c1f;box-shadow:0 16px 35px rgba(0,0,0,.55)}
+.management-song .song-menu.open{display:block}
+.management-song .song-option{width:100%;min-height:44px;padding:0 11px;border:0;border-radius:6px;background:transparent;color:#c7c9cd;text-align:left}
+.management-song .song-option.selected{background:#303134;color:#fff;font-weight:700}
 
-/* Management modal */
-.management-dialog {
-  padding-bottom: calc(14px + env(safe-area-inset-bottom));
-}
-
-.management-dialog .modal-header {
-  margin-bottom: 14px;
-}
-
-.management-dialog .divider {
-  margin: 18px 0;
-}
-
-.close-management-button {
-  display: block;
-  width: 100%;
-  min-height: 48px;
-  margin-top: 20px;
-  border: 1px solid rgba(255,255,255,.10);
-  border-radius: 8px;
-  background: #202124;
-  color: #f1f1f1;
-  font-weight: 700;
-  text-align: center;
-  appearance: none;
-  -webkit-appearance: none;
-}
-
-.close-management-button:active {
-  background: #2a2b2e;
-}
-
-
-/* Final management layout polish */
-.management-dialog {
-  width: min(100%, 560px);
-}
-
-.management-dialog .management-action {
-  min-height: 50px;
-  font-size: 14px;
-}
-
-.management-dialog .management-heading {
-  margin-top: 2px;
-  font-size: 12px;
-}
-
-@media (min-width: 700px) {
-  .management-dialog {
-    max-height: 88vh;
-  }
-}
-
-
-@media (max-width: 360px) {
-  .slide-grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
-}
-
-
-/* ADD TO HOME SCREEN PROMPT */
-.install-prompt {
-  position: fixed !important;
-  inset: 0 !important;
-  z-index: 9999 !important;
-  display: none;
-  align-items: center;
-  justify-content: center;
-  padding: 20px;
-  padding-top: calc(20px + env(safe-area-inset-top));
-  padding-bottom: calc(20px + env(safe-area-inset-bottom));
-  background: rgba(0, 0, 0, .74);
-}
-
-.install-prompt.show {
-  display: flex !important;
-}
-
-.install-prompt-box {
-  position: relative;
-  width: min(360px, 100%);
-  max-height: calc(100dvh - 40px);
-  overflow: auto;
-  padding: 26px 22px 22px;
-  background: #17191c;
-  border: 1px solid #30343a;
-  border-radius: 16px;
-  box-shadow: 0 20px 50px rgba(0,0,0,.55);
-  color: #fff;
-}
-
-.install-prompt-close {
-  position: absolute;
-  top: 10px;
-  right: 12px;
-  width: 34px;
-  height: 34px;
-  border: none;
-  background: transparent;
-  color: #aeb4bb;
-  font-size: 28px;
-  line-height: 1;
-}
-
-.install-prompt-icon {
-  font-size: 30px;
-  margin-bottom: 10px;
-}
-
-.install-prompt-box h2 {
-  margin: 0 0 8px;
-  font-size: 17px;
-  font-weight: 800;
-  letter-spacing: .5px;
-}
-
-.install-prompt-box p {
-  margin: 0 0 20px;
-  color: #aeb5bd;
-  font-size: 13px;
-  line-height: 1.5;
-}
-
-.install-steps {
-  display: flex;
-  flex-direction: column;
-  gap: 11px;
-  margin-bottom: 20px;
-}
-
-.install-steps div {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  color: #d8dce1;
-  font-size: 12px;
-}
-
-.install-steps strong {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 24px;
-  height: 24px;
-  flex-shrink: 0;
-  border-radius: 50%;
-  background: #292d32;
-  color: #fff;
-  font-size: 11px;
-}
-
-.install-prompt-button {
-  width: 100%;
-  height: 44px;
-  border: none;
-  border-radius: 7px;
-  background: #fff;
-  color: #111;
-  font-size: 12px;
-  font-weight: 800;
-}
-
-/* =========================================================
-   CLEAN FINAL MOBILE LAYOUT
-   ========================================================= */
-.top-sticky{position:sticky;top:0;z-index:1000;background:var(--bg);border-bottom:1px solid var(--border)}
-.top-sticky .app-header{position:relative;z-index:1001;display:flex;align-items:center;justify-content:space-between;padding:12px 16px 10px;padding-top:calc(12px + env(safe-area-inset-top));background:rgba(12,13,15,.98);border-bottom:1px solid var(--border)}
-.app-brand{min-width:0}.app-brand .app-kicker{margin-bottom:2px}.app-brand h1{margin:0;font-size:20px;line-height:1.05;letter-spacing:.5px;white-space:nowrap}
-.top-sticky .icon-button{width:42px;height:42px;display:flex;align-items:center;justify-content:center;flex-shrink:0;border:0;background:transparent;color:#b9bdc3;font-size:24px;padding:4px}
+/* STICKY HEADER AND MOBILE LAYOUT */
+.top-sticky{position:sticky;top:0;z-index:1000;border-bottom:1px solid var(--border);background:var(--bg)}
+.top-sticky .app-header{position:relative;z-index:1001;display:flex;align-items:center;justify-content:space-between;padding:12px 16px 10px;padding-top:calc(12px + env(safe-area-inset-top));border-bottom:1px solid var(--border);background:rgba(12,13,15,.98)}
+.app-brand{min-width:0}
+.app-brand .app-kicker{margin-bottom:2px}
+.app-brand h1{margin:0;font-size:20px;line-height:1.05;letter-spacing:.5px;white-space:nowrap}
+.top-sticky .icon-button{display:flex;width:42px;height:42px;flex-shrink:0;align-items:center;justify-content:center;padding:4px;border:0;background:transparent;color:#b9bdc3;font-size:24px}
 .top-sticky .song-card{display:none}
-.top-sticky .practice-sticky{position:relative;top:auto;z-index:1003;margin:0;padding:8px 12px 10px;background:rgba(12,13,15,.98);border-bottom:1px solid rgba(255,255,255,.08);box-shadow:0 10px 24px rgba(0,0,0,.28)}
-.top-sticky .preview-card{min-height:0;height:205px;padding:12px;margin-bottom:8px}.top-sticky .lyric-output{min-height:0;font-size:clamp(23px,6.5vw,38px);line-height:1.2;padding:12px}.top-sticky .output-card{margin-bottom:0;padding:6px;gap:8px}.top-sticky .output-button{min-height:48px;font-size:15px}
-.app{position:relative;z-index:1;width:min(100%,620px);margin:0 auto;padding:12px}.slides-card{padding:12px}.slide-grid{grid-template-columns:repeat(3,1fr);gap:7px}.slide-button{min-height:52px}
-.management-song{position:relative;z-index:100001;margin-bottom:14px}.management-label{color:var(--muted);font-size:10px;font-weight:800;letter-spacing:1.4px;margin-bottom:8px}.management-song .song-card{display:block;position:relative;width:100%;padding:0;margin:0;background:transparent;border:0}.management-song .song-button{width:100%;min-height:52px;display:flex;align-items:center;justify-content:space-between;border:1px solid var(--border);border-radius:8px;background:var(--panel2);color:var(--text);padding:0 12px;text-align:left;font-weight:700;font-size:16px}.management-song .dropdown-arrow{color:#999da4}.management-song .song-menu{position:absolute;left:0;right:0;top:calc(100% + 5px);z-index:100002!important;display:none;max-height:220px;overflow:auto;background:#1b1c1f;border:1px solid var(--border);border-radius:8px;padding:5px;box-shadow:0 16px 35px rgba(0,0,0,.55)}.management-song .song-menu.open{display:block}.management-song .song-option{width:100%;min-height:44px;border:0;border-radius:6px;background:transparent;color:#c7c9cd;text-align:left;padding:0 11px}.management-song .song-option.selected{background:#303134;color:white;font-weight:700}
-body>.modal{position:fixed!important;inset:0!important;width:100%!important;height:100%!important;z-index:99999!important;display:flex;align-items:flex-end;justify-content:center;padding:12px;background:rgba(0,0,0,.70)}body>.modal.hidden{display:none!important}body>.modal .modal-dialog{position:relative;z-index:100000!important;width:min(100%,520px);max-height:92vh;overflow-y:auto}#managementModal{z-index:99999!important}#managementModal .management-dialog{position:relative;z-index:100000!important;overflow:visible}#managementModal .management-song{position:relative;z-index:100001}#managementModal .song-menu{z-index:100002!important}#addSongModal,#editModal,#importModal{z-index:99999!important}
-#installPrompt{position:fixed!important;inset:0!important;width:100%!important;height:100%!important;z-index:1000000!important}
-@media(max-width:600px){.top-sticky .app-header{padding-left:14px;padding-right:14px}.app-brand h1{font-size:20px}.top-sticky .preview-card{height:205px}.top-sticky .lyric-output{font-size:clamp(22px,6vw,34px)}.management-dialog{max-height:88vh}.management-song .song-button{min-height:54px;font-size:17px}}
-@media(max-width:390px){.top-sticky .app-header{padding-left:12px;padding-right:12px}.app-brand h1{font-size:18px}.top-sticky .preview-card{height:190px}.top-sticky .lyric-output{font-size:21px;padding:10px}.top-sticky .output-button{min-height:46px;font-size:14px}.slide-button{min-height:50px;font-size:14px}}
+.top-sticky .practice-sticky{position:relative;top:auto;z-index:1003;margin:0;padding:8px 12px 10px;border-bottom:1px solid rgba(255,255,255,.08);background:rgba(12,13,15,.98);box-shadow:0 10px 24px rgba(0,0,0,.28)}
+.top-sticky .preview-card{min-height:0;height:205px;margin-bottom:8px;padding:12px}
+.top-sticky .lyric-output{min-height:0;padding:12px;font-size:clamp(23px,6.5vw,38px);line-height:1.2}
+.top-sticky .output-card{gap:8px;margin-bottom:0;padding:6px}
+.top-sticky .output-button{min-height:48px;font-size:15px}
+.app{position:relative;z-index:1;width:min(100%,620px);margin:0 auto;padding:12px}
+.slides-card{padding:12px}
+.slide-grid{grid-template-columns:repeat(3,1fr);gap:7px}
+.slide-button{min-height:52px}
+
+/* MODAL STACKING */
+body>.modal{position:fixed!important;inset:0!important;z-index:99999!important;display:flex;width:100%!important;height:100%!important;align-items:flex-end;justify-content:center;padding:12px;background:rgba(0,0,0,.70)}
+body>.modal.hidden{display:none!important}
+body>.modal .modal-dialog{position:relative;z-index:100000!important;width:min(100%,520px);max-height:92vh;overflow-y:auto}
+#managementModal .management-dialog{position:relative;z-index:100000!important;max-height:88vh;overflow:visible}
+#managementModal .management-song{position:relative;z-index:100001}
+#managementModal .song-menu{z-index:100002!important}
+#addSongModal,#editModal,#importModal{z-index:99999!important}
+
+/* INSTALL PROMPT */
+#installPrompt{position:fixed!important;inset:0!important;z-index:1000000!important;width:100%!important;height:100%!important}
+.install-prompt{position:fixed!important;inset:0!important;z-index:9999!important;display:none;align-items:center;justify-content:center;padding:20px;padding-top:calc(20px + env(safe-area-inset-top));padding-bottom:calc(20px + env(safe-area-inset-bottom));background:rgba(0,0,0,.74)}
+.install-prompt.show{display:flex!important}
+.install-prompt-box{position:relative;width:min(360px,100%);max-height:calc(100dvh - 40px);overflow:auto;padding:26px 22px 22px;border:1px solid #30343a;border-radius:16px;background:#17191c;box-shadow:0 20px 50px rgba(0,0,0,.55);color:#fff}
+.install-prompt-close{position:absolute;top:10px;right:12px;width:34px;height:34px;border:0;background:transparent;color:#aeb4bb;font-size:28px;line-height:1}
+.install-prompt-icon{margin-bottom:10px;font-size:30px}
+.install-prompt-box h2{margin:0 0 8px;font-size:17px;font-weight:800;letter-spacing:.5px}
+.install-prompt-box p{margin:0 0 20px;color:#aeb5bd;font-size:13px;line-height:1.5}
+.install-steps{display:flex;flex-direction:column;gap:11px;margin-bottom:20px}
+.install-steps div{display:flex;align-items:center;gap:10px;color:#d8dce1;font-size:12px}
+.install-steps strong{display:flex;width:24px;height:24px;flex-shrink:0;align-items:center;justify-content:center;border-radius:50%;background:#292d32;color:#fff;font-size:11px}
+.install-prompt-button{width:100%;height:44px;border:0;border-radius:7px;background:#fff;color:#111;font-size:12px;font-weight:800}
+
+/* ON/OFF STATES, TOUCH BEHAVIOUR AND TRANSITION SETTINGS */
+#onButton.active,#onButton.active.on{border:1px solid #4ade80;background:#164d2e;color:#fff;box-shadow:0 0 8px rgba(74,222,128,.65),0 0 20px rgba(74,222,128,.35),inset 0 0 10px rgba(74,222,128,.12)}
+#onButton:not(.active){background:#222326;border-color:var(--border);color:#aeb2b8;box-shadow:none}
+html,body{touch-action:manipulation;-webkit-text-size-adjust:100%}
+button,.output-button,.slide-button,.song-button{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;touch-action:manipulation}
+/* Keep the fader and its value visible; hide only Manual Timing. */
+.manual-row{display:none!important}
+#timingValue{display:block;min-width:100px;color:var(--green);font-weight:700}
+
+/* RESPONSIVE ADJUSTMENTS */
+@media(max-width:600px){
+  .top-sticky .app-header{padding-right:14px;padding-left:14px}
+  .app-brand h1{font-size:20px}
+  .top-sticky .preview-card{height:205px}
+  .top-sticky .lyric-output{font-size:clamp(22px,6vw,34px)}
+  .management-dialog{max-height:88vh}
+  .management-song .song-button{min-height:54px;font-size:17px}
+}
+@media(max-width:390px){
+  .top-sticky .app-header{padding-right:12px;padding-left:12px}
+  .app-brand h1{font-size:18px}
+  .top-sticky .preview-card{height:190px}
+  .top-sticky .lyric-output{padding:10px;font-size:21px}
+  .top-sticky .output-button{min-height:46px;font-size:14px}
+  .slide-button{min-height:50px;font-size:14px}
+}
 @media(max-width:360px){.slide-grid{grid-template-columns:repeat(2,1fr)}}
-@media(min-width:700px){body>.modal{align-items:center}.management-dialog{max-height:88vh}}
-
-
-/* ON BUTTON - GREEN GLOW WHEN ACTIVE */
-#onButton.active {
-  background: #164d2e !important;
-  border: 1px solid #4ade80 !important;
-  color: #ffffff !important;
-  box-shadow:
-    0 0 8px rgba(74, 222, 128, 0.65),
-    0 0 20px rgba(74, 222, 128, 0.35),
-    inset 0 0 10px rgba(74, 222, 128, 0.12);
-}
-
-/* OFF BUTTON - NORMAL WHEN INACTIVE */
-#onButton:not(.active) {
-  background: #222326;
-  border-color: rgba(255,255,255,.10);
-  color: #aeb2b8;
-  box-shadow: none;
-}
-
-
-/* PREVENT ACCIDENTAL DOUBLE-TAP ZOOM */
-html,
-body {
-  touch-action: manipulation;
-  -webkit-text-size-adjust: 100%;
-}
-
-button,
-.output-button,
-.slide-button,
-.song-button {
-  touch-action: manipulation;
-  -webkit-user-select: none;
-  user-select: none;
-  -webkit-touch-callout: none;
-}
-
-/* FIXED TRANSITION TIMING */
-#timingRange,
-.range-labels,
-.manual-row {
-  display: none !important;
-}
-
-.timing-row {
-  display: flex !important;
-  justify-content: flex-end;
-}
-
-#timingValue {
-  display: block;
-  min-width: 100px;
-  font-weight: 700;
-  color: var(--green);
-}
-
-/* HIDE MANUAL TIMING - KEEP FADER */
-.manual-row {
-  display: none !important;
+@media(min-width:700px){
+  .modal,body>.modal{align-items:center}
+  .management-dialog{max-height:88vh}
 }
